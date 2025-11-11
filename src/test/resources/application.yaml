@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: elotech
+  datasource:
+    url: jdbc:h2:mem:elotechdb-test;MODE=Oracle;DB_CLOSE_DELAY=0
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+    defer-datasource-initialization: true
